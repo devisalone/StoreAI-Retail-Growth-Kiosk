@@ -1,0 +1,681 @@
+{
+  "store_name": "Sri Durga Engineering Works",
+  "brands": ["Dr. Fixit", "Roff", "Pidilite", "Feviseal", "Terminator", "Araldite", "Somany"],
+  "products": [
+    {
+      "code": "101",
+      "name": "Dr. Fixit Pidiproof LW+",
+      "available_sizes": ["200 ML", "1 LT", "5 LT", "10 LT", "20 LT", "50 LT", "100 LT"],
+      "category": "Integral Liquid Waterproofing Compound",
+      "primary_use": "Waterproofing concrete, mortar, and plaster during construction",
+      "dosage": "200 ml per 50 kg bag of cement",
+      "key_benefits": ["Prevents dampness & seepage", "Protects steel rebar against corrosion", "Prevents efflorescence (shora/saltpetre)"],
+      "application_method": "Mix 200 ml LW+ per 50 kg bag of cement directly into gauging water. Do not add to dry cement.",
+      "ideal_for": "Slab concrete, foundation, external wall plastering, column and beam casting"
+    },
+    {
+      "code": "100",
+      "name": "Dr. Fixit Pidiproof LW+ Super",
+      "available_sizes": ["1 LT", "5 LT", "10 LT", "20 LT", "50 LT", "100 LT"],
+      "category": "Advanced Integral Liquid Waterproofing Compound",
+      "primary_use": "High performance integral waterproofing with plasticizing properties for concrete and mortar",
+      "dosage": "200 ml per 50 kg bag of cement",
+      "key_benefits": ["Improves workability and density of concrete", "Superior water reduction and anti-corrosion", "Eliminates honeycombing and dampness"],
+      "application_method": "Mix 200 ml per 50 kg bag into mixing water before adding to sand-cement mix.",
+      "ideal_for": "Heavy structural concrete, roof slabs, retaining walls, basements, and plastering"
+    },
+    {
+      "code": "W013",
+      "name": "Dr. Fixit Plaster Master",
+      "available_sizes": ["1 LT", "5 LT", "10 LT", "20 LT"],
+      "category": "Plaster Additive & Liquid Waterproofing",
+      "primary_use": "Specialized waterproofing and crack-prevention additive for external and internal plasters",
+      "dosage": "200 ml to 250 ml per 50 kg cement bag",
+      "key_benefits": ["Reduces plaster shrinkage cracks", "Increases plaster adhesion and cohesion", "Prevents rainwater penetration through walls"],
+      "application_method": "Dilute in water used for plaster mortar preparation. Mix thoroughly.",
+      "ideal_for": "External brick wall plastering, ceiling plastering, internal wall mortar"
+    },
+    {
+      "code": "105",
+      "name": "Dr. Fixit Powder Waterproof",
+      "available_sizes": ["500 GM", "30 KG"],
+      "category": "Integral Powder Waterproofing Compound",
+      "primary_use": "Waterproofing powder admixture for cement mortar and concrete",
+      "dosage": "1 kg powder per 50 kg bag of cement",
+      "key_benefits": ["Fills capillary pores in cement matrix", "Reduces water absorption in plaster", "Economical waterproofing for small jobs"],
+      "application_method": "Dry mix 1 kg powder thoroughly with 50 kg cement before adding sand and water.",
+      "ideal_for": "Brick masonry mortar, plastering, ground floor leveling, and repairs"
+    },
+    {
+      "code": "301",
+      "name": "Dr. Fixit Pidicrete URP",
+      "available_sizes": ["200 GM", "500 GM", "1 KG", "5 KG", "10 KG", "20 KG", "50 KG", "225 KG"],
+      "category": "SBR Polymer Bonding & Waterproofing Coating Agent",
+      "primary_use": "Multi-purpose SBR latex for concrete repair, bond coat, and surface waterproofing slurry",
+      "mixing_ratio": {
+        "waterproof_coating": "1 kg URP + 1.5 kg Cement (Apply 2 coats)",
+        "bond_coat": "1 kg URP + 1 kg Cement",
+        "repair_mortar": "1 kg URP + 5 kg Cement + 15 kg Sand + Water"
+      },
+      "key_benefits": ["High bond strength for old-to-new concrete", "Prevents water ingress in bathrooms and tanks", "Reduces cracking and shrinkage"],
+      "application_method": "Clean area thoroughly, pre-wet surface, apply primer bond coat, follow with 2 coats of URP-cement slurry within 4-6 hours.",
+      "ideal_for": "Bathroom/toilet waterproofing, terrace repair, balcony, water tanks, chajjas, and concrete crack repair"
+    },
+    {
+      "code": "302",
+      "name": "Dr. Fixit Super Latex",
+      "available_sizes": ["200 GM", "500 GM", "1 KG", "5 KG", "20 KG"],
+      "category": "Advanced Synthetic Rubber Latex Modifier",
+      "primary_use": "High performance waterproof modifier for cement mortar, plaster, and concrete bonding",
+      "mixing_ratio": "1 kg Super Latex + 1.5 kg Cement for waterproof coating slurry",
+      "key_benefits": ["Excellent flexibility and high bond strength", "Resists chemical attack and chloride ingress", "Waterproofs toilets and sunken slabs"],
+      "application_method": "Apply as slurry coating or modify mortar mix for patching and bonding.",
+      "ideal_for": "Sunken bathroom slabs, concrete repair patches, tile fixing additive, and structural bonding"
+    },
+    {
+      "code": "303",
+      "name": "Dr. Fixit Pidicrete MPB",
+      "available_sizes": ["1 KG", "10 KG"],
+      "category": "Multi-Purpose Acrylic Polymer Bonding Agent",
+      "primary_use": "Acrylic polymer modifier for cementitious coatings, mortar repair, and surface protection",
+      "mixing_ratio": "1 kg MPB + 2 kg Cement for protective waterproof slurry",
+      "key_benefits": ["UV resistant acrylic polymer", "Reduces water permeability significantly", "Improves impact and abrasion resistance"],
+      "application_method": "Mix with cement to form slurry, apply by brush in 2 cross-coats on pre-dampened surface.",
+      "ideal_for": "Terraces, external parapet walls, water retention structures, and mortar modification"
+    },
+    {
+      "code": "233",
+      "name": "Dr. Fixit Pidicrete WP",
+      "available_sizes": ["1 KG", "5 KG", "20 KG"],
+      "category": "Waterproofing Latex Additive",
+      "primary_use": "Economy latex additive for waterproof slurry coatings and masonry repair",
+      "mixing_ratio": "1 kg WP + 1.5 kg Cement",
+      "key_benefits": ["Economical waterproofing solution", "Good adhesion to brick and concrete", "Protects against mild dampness"],
+      "application_method": "Brush apply 2 coats of WP-cement mix on prepared substrate.",
+      "ideal_for": "Internal walls, chajjas, small water tanks, and plaster repair"
+    },
+    {
+      "code": "307",
+      "name": "Dr. Fixit All Seal",
+      "available_sizes": ["1 KG", "5 KG", "10 KG", "20 KG", "50 KG"],
+      "category": "All-in-One Waterproofing Liquid",
+      "primary_use": "Universal liquid waterproofing compound for masonry, slab, and plaster protection",
+      "dosage": "1 kg All Seal per 50 kg bag of cement",
+      "key_benefits": ["Multi-purpose applicability across all construction stages", "Waterproofing and strength improvement", "Anti-efflorescence property"],
+      "application_method": "Add to concrete/mortar mixing water during batching.",
+      "ideal_for": "Whole house construction, plastering, slab casting, and masonry mortar"
+    },
+    {
+      "code": "304",
+      "name": "Dr. Fixit Powercrete",
+      "available_sizes": ["20 KG", "50 KG", "100 KG"],
+      "category": "Heavy-Duty Polymer Concrete Modifier",
+      "primary_use": "High-strength acrylic polymer additive for industrial flooring, bridge decks, and heavy concrete repairs",
+      "mixing_ratio": "10% to 15% Powercrete by weight of cement",
+      "key_benefits": ["Extremely high compressive and tensile bond strength", "Resists heavy vehicular traffic and abrasion", "Impermeable to water and salts"],
+      "application_method": "Dose into concrete/mortar batch during mixing.",
+      "ideal_for": "Industrial shop floors, bridge repair, heavy structural concrete, and ramp flooring"
+    },
+    {
+      "code": "604",
+      "name": "Dr. Fixit Primeseal",
+      "available_sizes": ["1 LT", "4 LT", "10 LT", "20 LT"],
+      "category": "Waterproof Wall Primer Coat",
+      "primary_use": "Penetrative waterproof primer coat for exterior walls and roof surfaces before topcoat painting",
+      "coverage": "Approx 8-10 sq.m per liter depending on surface porosity",
+      "key_benefits": ["Binds loose dust particles", "Provides strong anchor for topcoat paints", "Seals minor surface pores against water absorption"],
+      "application_method": "Dilute 1:1 with clean water. Apply 1 coat using roller or brush.",
+      "ideal_for": "Exterior masonry walls, roof slabs prior to Raincoat / Roofseal topcoats"
+    },
+    {
+      "code": "601",
+      "name": "Dr. Fixit Raincoat (White Base)",
+      "available_sizes": ["1 LT", "4 LT", "10 LT", "20 LT"],
+      "category": "Waterproof Exterior Wall Coating",
+      "primary_use": "Heavy duty elastomeric waterproof coating and decorative paint finish for exterior walls",
+      "coverage": "Approx 3.5 - 4 sq.m per liter (2 coats)",
+      "key_benefits": ["Bridges cracks up to 2mm", "100% rain-proof and UV resistant", "Anti-fungal and washable decorative white base tintable"],
+      "application_method": "Apply 1 coat Primeseal, followed by 2 coats of undiluted Raincoat.",
+      "ideal_for": "External building facades, high-rise exterior walls, exposed side walls"
+    },
+    {
+      "code": "641",
+      "name": "Dr. Fixit Raincoat Classic (White Base)",
+      "available_sizes": ["1 LT", "4 LT", "10 LT", "20 LT"],
+      "category": "Elastomeric Wall Waterproof Coating",
+      "primary_use": "Classic performance exterior wall waterproof coating for long-lasting weather protection",
+      "key_benefits": ["Prevents water seepage during heavy monsoons", "High elasticity and crack bridging", "Resists dirt pick-up"],
+      "application_method": "Apply 1 coat primer + 2 coats Raincoat Classic.",
+      "ideal_for": "Residential and commercial exterior walls"
+    },
+    {
+      "code": "642",
+      "name": "Dr. Fixit Raincoat Select (White Base)",
+      "available_sizes": ["1 LT", "4 LT", "10 LT", "20 LT"],
+      "category": "Premium Exterior Waterproof Coating",
+      "primary_use": "Premium grade waterproof acrylic elastomeric coating for severe weather exposure",
+      "key_benefits": ["Superior crack-bridging capability", "High solar reflectance index (keeps walls cooler)", "10-year waterproofing performance"],
+      "application_method": "Apply over primed exterior wall surface in 2 coats.",
+      "ideal_for": "Premium homes, villas, commercial facades, coastal region buildings"
+    },
+    {
+      "code": "643",
+      "name": "Dr. Fixit Raincoat Base Coat",
+      "available_sizes": ["1 LT", "4 LT", "10 LT", "20 LT"],
+      "category": "High-Build Waterproof Intermediate Coat",
+      "primary_use": "High film-build flexible base coat used under Raincoat topcoats for maximum crack bridging",
+      "key_benefits": ["Fills structural micro-cracks", "Improves overall coating thickness and water resistance", "Protects against driving rain"],
+      "application_method": "Apply 1 coat over Primeseal before applying Raincoat topcoat.",
+      "ideal_for": "Severely cracked exterior wall surfaces, old building wall restoration"
+    },
+    {
+      "code": "651",
+      "name": "Dr. Fixit Raincoat Neo (White Base)",
+      "available_sizes": ["1 LT", "4 LT", "10 LT", "20 LT"],
+      "category": "Next-Gen Exterior Waterproof Coating",
+      "primary_use": "Advanced technology exterior waterproof coating offering high coverage and aesthetic finish",
+      "key_benefits": ["Quick drying and rain-resistant within hours", "Anti-algal and anti-fungal property", "Smooth white tintable finish"],
+      "application_method": "Apply 2 coats on primed exterior surface.",
+      "ideal_for": "Exterior building walls, apartment complexes"
+    },
+    {
+      "code": "653",
+      "name": "Dr. Fixit Roofseal Select (White/Grey/Terra)",
+      "available_sizes": ["4 LT", "20 LT"],
+      "category": "Premium Roof & Terrace Waterproof Coating",
+      "primary_use": "Heavy duty elastomeric roof membrane coating for roof slabs, terraces, and domes",
+      "key_benefits": ["Solar reflective white/grey/terra shades reduce roof temperature up to 10°C", "Bridges cracks up to 2mm", "Monolithic seamless waterproof layer"],
+      "application_method": "Clean roof, apply 1 coat Primeseal, lay fiberglass mesh on corners, apply 2 coats Roofseal Select.",
+      "ideal_for": "Flat roofs, sloping roofs, terrace gardens, exposed concrete slabs"
+    },
+    {
+      "code": "652",
+      "name": "Dr. Fixit Roofseal Classic New (White/Grey/Terra)",
+      "available_sizes": ["1 LT", "4 LT", "10 LT", "16 LT", "20 LT"],
+      "category": "Elastomeric Roof Waterproof Coating",
+      "primary_use": "Reliable waterproof coating for terrace slabs, preventing water leakage into ceilings",
+      "key_benefits": ["Seamless elastomeric layer", "Good UV resistance", "Reduces heat ingress on top floors"],
+      "application_method": "Apply 2 coats over primed clean roof surface.",
+      "ideal_for": "Residential terrace roofs, chajjas, sloped roofs"
+    },
+    {
+      "code": "654",
+      "name": "Dr. Fixit Roofseal Ultra",
+      "available_sizes": ["20 LT"],
+      "category": "Ultra-Performance Polyurethane-Hybrid Roof Membrane",
+      "primary_use": "Industrial grade high-durability roof waterproofing membrane for extreme weather",
+      "key_benefits": ["PU hybrid technology for extreme toughness", "Ponded water resistant (hydrolysis proof)", "15-year waterproofing protection"],
+      "application_method": "Apply by roller/airless spray in 2 thick coats.",
+      "ideal_for": "Large commercial roofs, industrial buildings, podiums, roofs with standing water"
+    },
+    {
+      "code": "610",
+      "name": "Dr. Fixit Sureseal",
+      "available_sizes": ["1 KG", "5 KG", "20 KG"],
+      "category": "Clear Transparent Waterproofing Coating",
+      "primary_use": "Transparent waterproof coating for exterior brick, tile, and stone surfaces without altering original look",
+      "key_benefits": ["100% transparent and non-yellowing", "Prevents dampness on face brick and stone", "Dust and stain resistant"],
+      "application_method": "Apply 2 coats by brush directly on clean, dry masonry/tile.",
+      "ideal_for": "Exposed brick walls, terracotta tiles, natural stone facades, heritage walls"
+    },
+    {
+      "code": "024",
+      "name": "Dr. Fixit Waterproof Wall Putty",
+      "available_sizes": ["5 KG", "20 KG", "40 KG"],
+      "category": "Waterproof White Cement Wall Putty",
+      "primary_use": "Waterproof cementitious wall leveling putty for internal and external walls",
+      "key_benefits": ["Water resistant formula prevents dampness peel-off", "Smooth, extra white finish", "Superior paint coverage"],
+      "application_method": "Mix with clean water (35-40%), apply 2 coats with putty blade (1.5mm max thickness).",
+      "ideal_for": "Internal wall smoothing, external wall preparation before painting"
+    },
+    {
+      "code": "656",
+      "name": "Dr. Fixit Primo Putty",
+      "available_sizes": ["20 KG"],
+      "category": "Premium Acrylic Waterproof Wall Putty",
+      "primary_use": "High adhesion smooth waterproof putty for exterior and interior walls",
+      "key_benefits": ["High crack resistance and flexible bond", "Resists moisture and flaking", "Super smooth surface for premium paints"],
+      "application_method": "Apply 2 coats over clean wall surface using putty knife.",
+      "ideal_for": "Plastered walls, ceilings, pre-cast panels"
+    },
+    {
+      "code": "112",
+      "name": "Dr. Fixit Primo White",
+      "available_sizes": ["1 LT", "4 LT", "10 LT", "20 LT"],
+      "category": "Waterproof White Primer Coat",
+      "primary_use": "White waterproof priming coat for walls and roofs",
+      "key_benefits": ["Provides bright white base coat", "Seals wall porosity", "Improves paint adhesion"],
+      "application_method": "Dilute with water and brush apply 1 coat.",
+      "ideal_for": "Internal and external plastered walls before painting"
+    },
+    {
+      "code": "112",
+      "name": "Dr. Fixit Pidifin 2K",
+      "available_sizes": ["3 KG", "9 KG", "15 KG", "30 KG"],
+      "category": "2-Component Acrylic Cementitious Coating",
+      "primary_use": "Flexible 2-pack polymer modified waterproof slurry coating for wet areas",
+      "mixing_ratio": "1 Part Liquid Polymer : 2 Parts Cementitious Powder (by weight)",
+      "key_benefits": ["Flexible membrane bridges hairline cracks", "Excellent bond with concrete and masonry", "Resists positive and negative water pressure"],
+      "application_method": "Mix liquid and powder with stirrer. Apply 2 coats perpendicular to each other.",
+      "ideal_for": "Bathroom sunken slabs, water tanks, balconies, basements, and kitchen wet areas"
+    },
+    {
+      "code": "113",
+      "name": "Dr. Fixit Fastflex",
+      "available_sizes": ["12 KG", "48 KG"],
+      "category": "2-Component Premium Flexible Elastomeric Coating",
+      "primary_use": "Heavy duty elastomeric waterproofing for areas subject to structural movement and water head",
+      "mixing_ratio": "1 Part Liquid Polymer : 2 Parts Powder (by weight)",
+      "key_benefits": ["Bridges cracks up to 1mm", "Resists up to 5 bar water pressure", "Non-toxic, safe for drinking water storage tanks"],
+      "application_method": "Apply 2 coats on pre-moistened surface using brush.",
+      "ideal_for": "Overhead water tanks, basements, swimming pools, large roof terraces, sewage tanks"
+    },
+    {
+      "code": "196",
+      "name": "Dr. Fixit Bitufix",
+      "available_sizes": ["5 LT", "20 LT"],
+      "category": "Cold-Applied Bituminous Waterproof Emulsion",
+      "primary_use": "Damp-proof membrane and protective coating for foundations, underground structures, and roofs",
+      "key_benefits": ["Forms thick rubberized black waterproof layer", "Protects against soil chemicals and moisture", "Easy cold application without heating"],
+      "application_method": "Apply 2 coats by brush or squeegee on dry concrete/masonry surface.",
+      "ideal_for": "Foundation footings, retaining walls, basement damp-proofing, gutters"
+    },
+    {
+      "code": "103",
+      "name": "Dr. Fixit Repellin WR",
+      "available_sizes": ["1 LT", "10 LT"],
+      "category": "Silicone Water Repellent Clear Coating",
+      "primary_use": "Clear penetrating silicone water repellent coat for porous exterior brick and stone surfaces",
+      "key_benefits": ["Invisible protection does not alter wall color", "Deep penetration keeps walls dry during heavy rain", "Prevents efflorescence and dirt buildup"],
+      "application_method": "Flooding application by spray or brush in 2 wet-on-wet coats.",
+      "ideal_for": "Exposed face brickwork, stone masonry, sand-faced plaster, concrete blocks"
+    },
+    {
+      "code": "104",
+      "name": "Dr. Fixit Dampguard",
+      "available_sizes": ["500 GM", "1 KG"],
+      "category": "Epoxy Dampness Treatment Coating",
+      "primary_use": "2-component epoxy coating for treating severe interior wall dampness, saltpetre (shora), and water seepage",
+      "mixing_ratio": "1 Part Resin : 1 Part Hardener (by weight)",
+      "key_benefits": ["Blocks severe dampness from internal walls", "Can be applied on damp masonry surfaces", "Over-paintable with wall putty and paint"],
+      "application_method": "Mix resin and hardener thoroughly. Brush apply 2 coats on bare wall plaster.",
+      "ideal_for": "Internal walls suffering from rising dampness, ground level wall seepage, bathroom wall exterior dampness"
+    },
+    {
+      "code": "107",
+      "name": "Dr. Fixit Krystalline",
+      "available_sizes": ["25 KG"],
+      "category": "Crystalline Waterproofing Coating",
+      "primary_use": "Capillary crystalline waterproofing system for below-grade concrete structures",
+      "key_benefits": ["Crystals grow deep into concrete pores to seal water pathways", "Self-heals micro-cracks up to 0.4mm", "Permanent waterproofing inside concrete body"],
+      "application_method": "Mix 5 parts powder with 2 parts water to form slurry, apply 2 coats on saturated surface.",
+      "ideal_for": "Basement walls, raft slabs, lift pits, water retaining structures, tunnels"
+    },
+    {
+      "code": "211",
+      "name": "Dr. Fixit Epoxy Bonding Agent",
+      "available_sizes": ["1 KG"],
+      "category": "Structural Epoxy Bonding Agent",
+      "primary_use": "2-component epoxy resin for structural bonding of old concrete to new wet concrete",
+      "mixing_ratio": "Resin + Hardener pre-measured pack",
+      "key_benefits": ["Bond strength exceeds tensile strength of concrete", "Long open time for concrete pouring", "Moisture tolerant"],
+      "application_method": "Mix parts A & B, brush onto old concrete surface, pour new concrete while epoxy is still tacky.",
+      "ideal_for": "Structural concrete joints, beam extension, column jacket bonding, slab repairs"
+    },
+    {
+      "code": "135",
+      "name": "Dr. Fixit Bathseal Tape",
+      "available_sizes": ["1 Roll"],
+      "category": "Self-Adhesive Waterproofing Sealing Tape",
+      "primary_use": "Self-adhesive butyl rubber waterproof tape for sealing pipe penetrations, wall joints, and corners",
+      "key_benefits": ["Instant waterproof seal around PVC/metal pipes", "Highly flexible and elastic", "Cold applied without torching"],
+      "application_method": "Peel release film and press firmly around pipe collars and corner joints.",
+      "ideal_for": "Bathroom pipe outlets, sanitary drainage joints, roof drain collar sealing"
+    },
+    {
+      "code": "226",
+      "name": "Dr. Fixit Polymer Mortar HB",
+      "available_sizes": ["25 KG"],
+      "category": "High-Build Structural Repair Mortar",
+      "primary_use": "Ready-to-use polymer modified fiber reinforced mortar for high-thickness structural concrete repair",
+      "key_benefits": ["High build application up to 50mm in single layer", "Non-shrink formula prevents secondary cracking", "High strength concrete repair"],
+      "application_method": "Mix 25 kg bag with 3.5 - 4.0 liters clean water. Apply by trowel on primed concrete area.",
+      "ideal_for": "Spalled concrete beams, columns, slab soffits, honeycombed concrete repair"
+    },
+    {
+      "code": "204",
+      "name": "Dr. Fixit Rust Remover",
+      "available_sizes": ["500 ML", "1 LT"],
+      "category": "Chemical Rebar Rust Cleaning Liquid",
+      "primary_use": "Chemical liquid for removing rust from steel reinforcement bars before concrete repair",
+      "key_benefits": ["Dissolves rust quickly without harming steel", "Restores clean metal surface for bond coat", "Easy brush application"],
+      "application_method": "Apply rust remover liquid on corroded steel bars using brush. Leave for 15-30 min, scrub wire brush, wipe clean.",
+      "ideal_for": "Corroded steel bars in damaged concrete columns, beams, slabs"
+    },
+    {
+      "code": "202",
+      "name": "Dr. Fixit Crack-X Powder",
+      "available_sizes": ["500 GM", "1 KG", "25 KG"],
+      "category": "Cementitious Crack Filler Powder",
+      "primary_use": "Non-shrink cementitious powder for filling deep plaster and concrete cracks (> 5mm)",
+      "key_benefits": ["Zero shrinkage after setting", "Strong mechanical bond with masonry", "Paintable after 24 hours"],
+      "application_method": "V-groove the crack, moisten area, mix powder with water to firm paste, pack tightly using trowel.",
+      "ideal_for": "Wide plaster cracks, wall gaps, concrete structural cracks before painting"
+    },
+    {
+      "code": "201",
+      "name": "Dr. Fixit Crack-X Paste",
+      "available_sizes": ["300 GM", "500 GM", "1 KG", "5 KG"],
+      "category": "Acrylic Ready-to-Use Crack Filler Paste",
+      "primary_use": "Flexible acrylic paste for filling plaster cracks up to 5mm width on interior and exterior walls",
+      "key_benefits": ["Single component, no mixing needed", "Flexible non-shrink formula", "Smooth finish over-paintable"],
+      "application_method": "Clean V-grooved crack, press paste firmly into crack using putty knife/spatula.",
+      "ideal_for": "Hairline and medium plaster cracks on walls and ceilings"
+    },
+    {
+      "code": "501",
+      "name": "Feviseal GP Pro (Clear / White / Black)",
+      "available_sizes": ["280 ML Cartridge"],
+      "category": "General Purpose Silicone Sealant",
+      "primary_use": "General purpose acetoxy silicone sealant for glass, aluminum, ceramic, and sanitary sealing",
+      "key_benefits": ["Fast curing and permanently flexible", "Excellent adhesion to glass and metal", "Waterproof and weather tight"],
+      "application_method": "Apply using standard sealant caulking gun. Tool joint smooth within 5 minutes.",
+      "ideal_for": "Window glass sealing, aluminum frame joints, shower enclosure sealing"
+    },
+    {
+      "code": "501",
+      "name": "Feviseal Neutral Pro (White / Black / Clear)",
+      "available_sizes": ["280 ML Cartridge"],
+      "category": "Neutral Cure Silicone Sealant",
+      "primary_use": "Non-corrosive neutral cure silicone sealant for sensitive metals, mirrors, masonry, and roofing",
+      "key_benefits": ["Non-corrosive to steel, copper, and mirrors", "Odourless neutral curing", "High movement capability"],
+      "application_method": "Apply into joint using caulking gun.",
+      "ideal_for": "Mirror sealing, metal roof sheet joints, concrete facade joints, polycarbonate sheets"
+    },
+    {
+      "code": "501",
+      "name": "Feviseal Weatherproof Pro (White / Black / Clear)",
+      "available_sizes": ["280 ML Cartridge"],
+      "category": "Weatherproof Silicone Sealant",
+      "primary_use": "High performance exterior weatherproofing sealant for curtain walls and building facade expansion joints",
+      "key_benefits": ["Outstanding UV, ozone, and rain resistance", "±25% joint movement accommodation", "Long service life"],
+      "application_method": "Gun into properly backed expansion joint.",
+      "ideal_for": "Glass curtain walling, structural glazing perimeter, stone panel expansion joints"
+    },
+    {
+      "code": "HY100",
+      "name": "Feviseal HY 100 (LM Grey / White)",
+      "available_sizes": ["600 ML Sausage"],
+      "category": "Low Modulus Hybrid Polyether Sealant",
+      "primary_use": "Paintable low modulus hybrid sealant for exterior concrete expansion joints and cladding",
+      "key_benefits": ["Paintable with exterior wall paints", "Non-staining on marble and granite", "High elasticity"],
+      "application_method": "Apply using sausage sealant gun.",
+      "ideal_for": "Precast concrete joints, expansion joints, stone cladding perimeter"
+    },
+    {
+      "code": "HY300",
+      "name": "Feviseal HY 300 (HM Grey / White)",
+      "available_sizes": ["600 ML Sausage"],
+      "category": "High Modulus Hybrid Polyether Sealant",
+      "primary_use": "High modulus hybrid sealant for heavy-duty structural and flooring joints",
+      "key_benefits": ["High mechanical strength and tear resistance", "Bubble-free curing", "Paintable"],
+      "application_method": "Gun into floor expansion joint.",
+      "ideal_for": "Industrial floor joints, trafficable joints, civil engineering structures"
+    },
+    {
+      "code": "515",
+      "name": "Feviseal Multipurpose Acrylic Sealant",
+      "available_sizes": ["280 ML Cartridge"],
+      "category": "Paintable Acrylic Gap Sealant",
+      "primary_use": "Water-based acrylic gap sealant for internal door/window frames and skirting boards",
+      "key_benefits": ["Easily over-paintable", "Easy water cleanup", "Fills interior perimeter gaps"],
+      "application_method": "Apply with caulking gun, smooth with wet sponge.",
+      "ideal_for": "Internal door frame gaps, window frame perimeters, plasterboard joints"
+    },
+    {
+      "code": "501-M",
+      "name": "M-Seal Feviseal Bathroom & Kitchen",
+      "available_sizes": ["280 ML Cartridge"],
+      "category": "Anti-Fungal Sanitary Silicone Sealant",
+      "primary_use": "Sanitary silicone sealant with fungicide for sealing wet area fixtures",
+      "key_benefits": ["Resists black mold and fungal growth", "100% waterproof seal", "Stays shiny and clean"],
+      "application_method": "Gun around sink, washbasin, and bathtub perimeters.",
+      "ideal_for": "Washbasin gaps, bathtub edges, kitchen counter joints, shower trays"
+    },
+    {
+      "code": "404",
+      "name": "Dr. Fixit Fevimate TG (Lily White / Ivory)",
+      "available_sizes": ["500 GM"],
+      "category": "Tile Joint Grout Powder",
+      "primary_use": "Cementitious tile joint filler for narrow tile gaps on floors and walls",
+      "key_benefits": ["Smooth crack-free finish", "Good color retention", "Easy water mixing"],
+      "application_method": "Mix powder with water, press into joints with rubber float, wipe clean.",
+      "ideal_for": "Ceramic and vitrified floor/wall tile joint filling"
+    },
+    {
+      "code": "T16",
+      "name": "Dr. Fixit Roff Cera Clean",
+      "available_sizes": ["500 ML", "1 LT", "5 LT"],
+      "category": "Heavy Duty Tile & Sanitary Cleaner",
+      "primary_use": "High performance cleaning liquid for removing tough stains, hard water marks, saltpetre (shora), and grease from tiles",
+      "key_benefits": ["Removes stubborn cement stains and white lime deposits fast", "Does not damage ceramic glaze", "Restores original tile shine"],
+      "application_method": "Use neat for heavy stains, or dilute 1:1 with water for regular cleaning. Apply on tile, leave for 2-3 min, scrub lightly, and rinse thoroughly with water.",
+      "ideal_for": "Bathroom wall/floor tiles, kitchen tiles, balcony tiles, washbasins, ceramic sanitaryware"
+    },
+    {
+      "code": "T13",
+      "name": "Roff Rainbow Tile Mate (RTM) Epoxy Grout",
+      "available_sizes": ["262 GM Pack", "738 GM Powder Pack (Jaisalmer, Lilly White, Jet Black)"],
+      "category": "3-Component Epoxy Tile Joint Grout",
+      "primary_use": "100% stainproof, chemical resistant epoxy grout for tile and stone joints",
+      "mixing_ratio": "Resin + Hardener + Colored Powder pre-measured kit",
+      "key_benefits": ["100% waterproof and stainproof (oil, curry, acids)", "Zero water absorption and anti-bacterial", "High mechanical strength"],
+      "application_method": "Mix resin, hardener, and powder thoroughly. Apply into tile joints using rubber float. Clean excess within 30 min using scrubbing pad and water.",
+      "ideal_for": "Kitchen counter tiles, bathroom floors, swimming pools, hospitals, commercial kitchens"
+    },
+    {
+      "code": "T01",
+      "name": "Roff T01 Adhesive (Master Fix)",
+      "available_sizes": ["20 KG"],
+      "category": "General Purpose Cementitious Tile Adhesive",
+      "primary_use": "Fixing ceramic floor and wall tiles internally",
+      "mixing_ratio": "20 kg bag + 5-5.5 liters water",
+      "key_benefits": ["No tile soaking required", "Superior bond over traditional cement mortar", "Saves time and labor"],
+      "application_method": "Mix with water to smooth paste, apply with notched trowel, press tiles.",
+      "ideal_for": "Internal floor tiling and small format ceramic wall tiles"
+    },
+    {
+      "code": "T02",
+      "name": "Roff T02 Adhesive (Vitrified Tile Fix)",
+      "available_sizes": ["20 KG"],
+      "category": "Polymer Modified Tile Adhesive",
+      "primary_use": "Fixing vitrified tiles and ceramic tiles on internal floors and walls",
+      "mixing_ratio": "20 kg bag + 5.5 liters water",
+      "key_benefits": ["High bond strength for dense vitrified tiles", "No hollow sound or tile popping", "Slump resistant"],
+      "application_method": "Apply notched bed, press vitrified tiles firmly.",
+      "ideal_for": "Vitrified floor tiles, marble, granite on internal floors"
+    },
+    {
+      "code": "T03",
+      "name": "Roff T03 Adhesive (Glass Mosaic & Exterior Tile)",
+      "available_sizes": ["20 KG"],
+      "category": "High Polymer Modified White / Grey Tile Adhesive",
+      "primary_use": "Fixing glass mosaic, marble, natural stone, and external wall tiles",
+      "key_benefits": ["Flexible polymer bond handles thermal expansion", "White color highlights glass mosaic beauty", "Waterproof bond"],
+      "application_method": "Apply notch trowel bed, press glass mosaic/stone.",
+      "ideal_for": "Swimming pools, glass mosaic tiles, external wall tile cladding"
+    },
+    {
+      "code": "T05",
+      "name": "Roff T05 Adhesive (Non-Skid Premium)",
+      "available_sizes": ["20 KG"],
+      "category": "Premium Heavy Duty Tile & Stone Adhesive",
+      "primary_use": "Fixing large format vitrified tiles, marble, and granite slabs on high traffic floors and walls",
+      "key_benefits": ["High load bearing capacity", "Zero sag formula for heavy wall cladding", "High polymer modification"],
+      "application_method": "Double buttering method on large format tiles.",
+      "ideal_for": "Large vitrified slabs (800x1600mm+), exterior marble cladding, commercial malls"
+    },
+    {
+      "code": "T09",
+      "name": "Roff T09 Adhesive (Sub-Tile & Drywall Fix)",
+      "available_sizes": ["20 KG"],
+      "category": "Flexible High Performance Tile Adhesive",
+      "primary_use": "Fixing tiles over drywall boards (bison, cement board, plywood) and tile-on-tile re-tiling",
+      "key_benefits": ["Bonds directly on existing tiles without chipping", "Flexible bond absorbs board vibrations", "High adhesion"],
+      "application_method": "Apply adhesive bed over clean old tiles or drywall.",
+      "ideal_for": "Tile-on-tile renovation, cement board tile fixing, wooden substrate tiling"
+    },
+    {
+      "code": "TERM-STR",
+      "name": "Terminator Structure Preservative",
+      "available_sizes": ["500 ML", "1 LT", "5 LT"],
+      "category": "Anti-Termite Structure Treatment Liquid",
+      "primary_use": "Heavy duty anti-termite chemical for soil treatment, foundation, and building structure preservation",
+      "key_benefits": ["Kills termites and prevents future colony entry", "Long lasting barrier protection", "Odourless eco-friendly formula"],
+      "application_method": "Dilute with water/kerosene as instructed, spray/inject into soil trenches or masonry holes.",
+      "ideal_for": "Pre-construction and post-construction anti-termite treatment"
+    },
+    {
+      "code": "TERM-WD",
+      "name": "Terminator Wood Preservative",
+      "available_sizes": ["1 LT"],
+      "category": "Clear Wood & Plywood Anti-Termite Solution",
+      "primary_use": "Clear liquid preservative for protecting furniture, doors, windows, and wooden structures against termites and borers",
+      "key_benefits": ["Transparent formula does not stain wood grain", "Deep penetrating anti-borer & anti-termite protection", "Ready to use without dilution"],
+      "application_method": "Apply generously with brush on bare wood or inject into borer holes using syringe.",
+      "ideal_for": "Wooden doors, window frames, plywood wardrobes, furniture, wooden beams"
+    },
+    {
+      "code": "T14",
+      "name": "Roff Rainbow Tile Mate Wide Additive",
+      "available_sizes": ["200 ML"],
+      "category": "Liquid Polymer Enhancer for Tile Grout",
+      "primary_use": "Liquid polymer admixture mixed with cementitious tile grouts for wide joint filling (5mm to 12mm)",
+      "key_benefits": ["Improves grout flexibility and adhesion", "Reduces water absorption in tile joints", "Prevents cracking in wide tile gaps"],
+      "application_method": "Replace water with Roff T14 liquid when mixing tile grout powder.",
+      "ideal_for": "Wide tile joints, rustic tile floor joints, outdoor terrace tile grouting"
+    },
+    {
+      "code": "T32",
+      "name": "Roff Tile Spacers",
+      "available_sizes": ["Pack of Spacers (2mm, 3mm, 4mm, 5mm)"],
+      "category": "Precision Tiling Accessories",
+      "primary_use": "Plastic cross spacers for ensuring uniform gap width between tiles during installation",
+      "key_benefits": ["Ensures straight, level tile alignment", "Prevents tile edge chipping", "Standardizes grout joint width"],
+      "application_method": "Insert cross spacers at corners of tiles during adhesive laying. Remove before grouting.",
+      "ideal_for": "All ceramic, vitrified, marble floor and wall tile installations"
+    },
+    {
+      "code": "MK",
+      "name": "Marinekoat",
+      "available_sizes": ["1 LT"],
+      "category": "Marine Grade Clear Protective Varnish",
+      "primary_use": "Clear waterproof coating for wooden boat surfaces and exposed exterior timber",
+      "key_benefits": ["Extreme water and salt-spray resistance", "High gloss weather resistant finish", "UV resistant"],
+      "application_method": "Brush apply 2-3 coats on clean sanded wood.",
+      "ideal_for": "Exterior timber, marine wooden fixtures, garden wooden furniture"
+    },
+    {
+      "code": "EG-GOLD",
+      "name": "Epoxy Grout Majestic Sunrise Gold",
+      "available_sizes": ["1 KG"],
+      "category": "Metallic Designer Epoxy Grout",
+      "primary_use": "Decorative metallic gold sparkle epoxy grout for luxury tile and marble joints",
+      "key_benefits": ["Stunning metallic gold shimmer effect", "100% waterproof and stainproof", "Anti-fungal"],
+      "application_method": "Mix resin, hardener, and metallic glitter powder. Fill into joints with rubber float.",
+      "ideal_for": "Luxury bathroom tiles, feature walls, marble floor highlights"
+    },
+    {
+      "code": "T11",
+      "name": "Roff Rainbow Tile Mate (Snow White / Jet Black)",
+      "available_sizes": ["1 KG"],
+      "category": "Premium Cementitious Tile Joint Grout",
+      "primary_use": "Water resistant cementitious grout powder for tile joints up to 4mm",
+      "key_benefits": ["Rich color pigments (Snow White / Jet Black)", "Non-shrinking and non-cracking", "Easy cleaning"],
+      "application_method": "Mix 1 kg with approx 300ml clean water. Press into joints using float.",
+      "ideal_for": "Internal wall and floor ceramic tile jointing"
+    },
+    {
+      "code": "SOM-333",
+      "name": "Somany 333 Adhesive",
+      "available_sizes": ["20 KG"],
+      "category": "Cementitious Tile Adhesive",
+      "primary_use": "Polymer modified adhesive for fixing ceramic floor and wall tiles",
+      "key_benefits": ["Strong bonding strength", "Easy workability", "Prevents tile hollow sounds"],
+      "application_method": "Mix 20 kg with water, apply notched bed.",
+      "ideal_for": "Internal residential ceramic floor and wall tiling"
+    },
+    {
+      "code": "SOM-444",
+      "name": "Somany 444 Adhesive",
+      "available_sizes": ["20 KG"],
+      "category": "Premium Vitrified Tile Adhesive",
+      "primary_use": "High polymer modified tile adhesive for vitrified tiles and heavy stone floor laying",
+      "key_benefits": ["High adhesion for non-porous vitrified tiles", "Suitable for large format floor tiles", "Water resistant"],
+      "application_method": "Apply notched adhesive bed on floor substrate.",
+      "ideal_for": "Vitrified floor tiles, commercial floors, granite floor fixing"
+    },
+    {
+      "code": "ARAL-STD",
+      "name": "Araldite Standard Epoxy",
+      "available_sizes": ["9 GM", "13 GM", "90 GM", "180 GM", "450 GM", "1.8 KG"],
+      "category": "2-Component Heavy-Duty Epoxy Adhesive",
+      "primary_use": "High strength 2-component epoxy resin adhesive for bonding metal, marble, granite, ceramic, wood, and glass",
+      "mixing_ratio": "1 Part Resin (Blue Tube) : 1 Part Hardener (Red Tube)",
+      "key_benefits": ["Unmatched bonding strength", "Waterproof, heat resistant, and chemical resistant", "Sets firmly in 45-60 minutes, full cure in 24 hours"],
+      "application_method": "Mix equal parts of resin and hardener on a clean plate. Apply onto clean surfaces, clamp tightly for 4-6 hours.",
+      "ideal_for": "Fixing broken stone/marble, metal repair, wooden furniture joints, glass to metal bonding"
+    },
+    {
+      "code": "ARAL-KLR",
+      "name": "Araldite Klear 5",
+      "available_sizes": ["5 GM", "26 GM", "180 GM", "270 GM"],
+      "category": "5-Minute Fast Curing Clear Epoxy Adhesive",
+      "primary_use": "Fast setting transparent epoxy adhesive for quick invisible repairs on glass, jewelry, ceramic, and plastic",
+      "mixing_ratio": "1 Part Resin : 1 Part Hardener",
+      "key_benefits": ["Sets fast in 5 minutes", "Crystal clear transparent bond line", "Waterproof and durable"],
+      "application_method": "Mix equal quantities, apply instantly and hold surfaces together for 5 minutes.",
+      "ideal_for": "Glass repairs, ceramic ornament repair, fast stone fixing, crystal craft"
+    },
+    {
+      "code": "ARAL-MECH",
+      "name": "Araldite Mechanik",
+      "available_sizes": ["5 GM"],
+      "category": "Heavy Duty Industrial Epoxy Paste",
+      "primary_use": "Steel filled high strength epoxy paste for mechanical part repairs, thread sealing, and metal crack filling",
+      "key_benefits": ["Can be drilled, tapped, and machined after curing", "High heat and oil resistance", "Steel-like hardness"],
+      "application_method": "Mix equal parts, apply to cracked metal part, allow 24-hour cure.",
+      "ideal_for": "Machine part repair, engine block cracks, pipe leak sealing, metal tool fixing"
+    },
+    {
+      "code": "FK-50",
+      "name": "102Lv Fevi Kwik",
+      "available_sizes": ["50 GM Bottle"],
+      "category": "Instant Cyanoacrylate Adhesive Liquid",
+      "primary_use": "Instant high-speed bonding adhesive for plastic, rubber, metal, wood, and leather",
+      "key_benefits": ["Bonds in seconds", "Low viscosity penetrative formula", "Precision nozzle applicator"],
+      "application_method": "Apply single drop on clean surface, press immediately for 5-10 seconds.",
+      "ideal_for": "Instant plastic repair, rubber seals, shoes, hardware fixture quick fix"
+    },
+    {
+      "code": "FLEX-50",
+      "name": "Flex Kwik",
+      "available_sizes": ["50 GM Bottle"],
+      "category": "Flexible Cyanoacrylate Instant Adhesive",
+      "primary_use": "Instant bonding cyanoacrylate modified for flexible substrates like PVC banners, flex sheets, rubber, and leather",
+      "key_benefits": ["Flexible bond does not become brittle", "Fast setting within seconds", "High peel strength"],
+      "application_method": "Apply drop along edge, press flex sheet together.",
+      "ideal_for": "Flex banner joining, footwear repair, rubber gasket bonding, vinyl sheet repair"
+    },
+    {
+      "code": "T34",
+      "name": "STARLIKE Epoxy Grout (Snow White)",
+      "available_sizes": ["1 KG", "5 KG"],
+      "category": "Ultra-Premium 2-Component Epoxy Grout",
+      "primary_use": "Ultra-premium Italian technology epoxy grout for luxury tile, mosaic, and natural stone joints",
+      "key_benefits": ["100% stainproof, chemical proof, and acid proof", "UV resistant color stability", "Smooth luxury surface finish"],
+      "application_method": "Mix paste and hardener, fill joints with rubber float, clean with special cellulose sponge.",
+      "ideal_for": "Luxury villa bathrooms, swimming pools, spa, marble floor joints"
+    }
+  ]
+}

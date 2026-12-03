@@ -1,0 +1,13 @@
+# Environment variables & secrets
+.env
+**/.env
+*.env
+*.swp
+.*.swp
+..env.swp
+
+# Python virtual environment & cache
+venv/
+__pycache__/
+*.py[cod]
+*$py.class
